@@ -20,3 +20,4 @@ Repository ini berisi kumpulan mini-aplikasi yang dibangun menggunakan bahasa pe
 2. Unduh atau *clone* repository ini:
    ```bash
    git clone [https://github.com/ismiseptia/java-fundamentals-practice.git](https://github.com/ismiseptia/java-fundamentals-practice.git)
+3. Buka masing-masing file .java di NetBeans, lalu klik Run File (Shift + F6).
