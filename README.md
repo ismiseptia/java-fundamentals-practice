@@ -19,4 +19,4 @@ Repository ini berisi kumpulan mini-aplikasi yang dibangun menggunakan bahasa pe
 1. Pastikan **JDK (Java Development Kit)** dan **Apache NetBeans IDE** sudah terpasang di komputer.
 2. Unduh atau *clone* repository ini:
    ```bash
-   git clone [https://github.com/USERNAME-GITHUB-KAMU/java-fundamentals-practice.git](https://github.com/USERNAME-GITHUB-KAMU/java-fundamentals-practice.git)
+   git clone [https://github.com/ismiseptia/java-fundamentals-practice.git](https://github.com/ismiseptia/java-fundamentals-practice.git)
