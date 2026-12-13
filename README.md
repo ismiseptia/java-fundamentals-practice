@@ -1,6 +1,6 @@
 # Java Fundamentals Practice
 
-Repository ini berisi kumpulan mini-aplikasi yang dibangun menggunakan bahasa pemrograman **Java** sebagai dokumentasi pembelajaran pada mata kuliah **Pemrograman Dasar** (Program Studi Sistem Informasi, UIN Sunan Ampel Surabaya).
+Repository ini berisi kumpulan mini-aplikasi dan dokumentasi praktikum yang dibangun menggunakan bahasa pemrograman **Java** pada mata kuliah **Pemrograman Dasar** serta **Struktur Data** (Program Studi Sistem Informasi, UIN Sunan Ampel Surabaya).
 
 ## Daftar Proyek
 
@@ -15,9 +15,14 @@ Repository ini berisi kumpulan mini-aplikasi yang dibangun menggunakan bahasa pe
 - **Konsep yang Diterapkan:** GUI Builder (Apache NetBeans), *Event-Driven Programming* (`ActionPerformed`), struktur kontrol `switch-case`, manipulasi `String`, dan konversi tipe data (`Double.parseDouble`).
 - **Dokumentasi:** Laporan teknis lengkap tersedia di [`/02-calculator-gui/docs`](./02-calculator-gui/docs).
 
+### 3. Struktur Data & Algoritma (Laporan Praktikum)
+- **Folder:** [`/03-data-structures`](./03-data-structures)
+- **Deskripsi:** Dokumentasi dan implementasi konsep struktur data fundamental pada mata kuliah **Struktur Data**, mencakup **Sorting**, **Hash Table**, **Tree**, dan **Graph**.
+
 ## Cara Menjalankan Proyek
 1. Pastikan **JDK (Java Development Kit)** dan **Apache NetBeans IDE** sudah terpasang di komputer.
 2. Unduh atau *clone* repository ini:
    ```bash
    git clone https://github.com/ismiseptia/java-fundamentals-practice.git
+   ```
 3. Buka masing-masing file .java di NetBeans, lalu klik Run File (Shift + F6).
